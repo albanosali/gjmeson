@@ -88,6 +88,11 @@
 1f954 | Potato | Patate | pëtéjto | potato | patate
 1f9c5 | Onion | Qepë | ánjën | onion | qepe
 1f955 | Carrot | Karotë | kérët | carrot | karote
+= kitchen | 1f373 | Në kuzhinë
+1f944 | Spoon | Lugë | spuun | spoon | luge
+1f374 | Fork | Pirun | fork | fork | pirun
+1f37d-fe0f | Plate | Pjatë | plejt | plate | pjate
+1f52a | Knife | Thikë | najf | knife | thike
 = house | 1f3e0 | Shtëpia
 1f3e0 | House | Shtëpi | haus | house | shtepi
 1f6aa | Door | Derë | dor | door | dere
