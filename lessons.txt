@@ -61,6 +61,40 @@
 1fa91 | Can I sit down? | Mund të ulem? | ken aj sit daun
 1f691 | Call an ambulance! | Thirrni ambulancën! | kol ën émbjulëns
 
+= work | 💼 | Në punë
+👋 | Good morning, everyone | Mirëmëngjes të gjithëve | gud mórning, évriuan
+🆕 | I am new here | Jam e re këtu | aj em nju hiër
+❓ | What should I do now? | Çfarë duhet të bëj tani? | uat shud aj du nau
+👀 | Can you show me how? | Mund të më tregoni si bëhet? | ken ju shou mii hau
+✅ | I have finished | Kam mbaruar | aj hev fínisht
+⏳ | I need more time | Më duhet më shumë kohë | aj niid mor tajm
+🧤 | Where are the gloves? | Ku janë dorezat? | uer ar dhë glavz
+🧹 | I will clean this | Do ta pastroj këtë | aj uill kliin dhis
+⚠️ | Be careful! | Kujdes! | bii kérful
+🔧 | This is broken | Kjo është prishur | dhis iz bróuken
+
+= boss | 🤝 | Me shefin dhe kolegët
+🙋 | Can I ask a question? | Mund të bëj një pyetje? | ken aj ask ë kuésçën
+🤝 | Can I help you? | Mund t'ju ndihmoj? | ken aj help ju
+👍 | No problem | S'ka problem | nou próblëm
+🏆 | Good job! | Punë shumë e mirë! | gud xhob
+😔 | Sorry, I am late | Më falni, u vonova | sóri, aj em lejt
+😅 | I made a mistake | Bëra një gabim | aj mejd ë mistéjk
+📞 | I will call you later | Do t'ju telefonoj më vonë | aj uill kol ju léjtër
+📅 | We have a meeting today | Sot kemi një mbledhje | ui hev ë míting tudéj
+👋 | See you on Monday | Shihemi të hënën | sii ju on mándej
+
+= hours | ⏰ | Orari dhe paga
+⏰ | What time do I start? | Në çfarë ore filloj? | uat tajm du aj start
+🏁 | What time do I finish? | Në çfarë ore mbaroj? | uat tajm du aj fínish
+☕ | When is the break? | Kur është pushimi? | uen iz dhë brejk
+📆 | Do I work tomorrow? | A punoj nesër? | du aj uërk tumórou
+🏖️ | I need a day off | Më duhet një ditë pushimi | aj niid ë dej of
+🤒 | I am sick today | Sot jam e sëmurë | aj em sik tudéj
+💵 | When do I get paid? | Kur paguhem? | uen du aj get pejd
+✍️ | Where do I sign? | Ku duhet të firmos? | uer du aj sajn
+🏠 | Can I go home now? | Mund të shkoj në shtëpi tani? | ken aj gou houm nau
+
 = family | 1f475 | Familja
 1f475 | Grandmother | Gjyshe | grénd-madhër
 1f474 | Grandfather | Gjysh | grénd-fadhër

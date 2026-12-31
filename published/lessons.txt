@@ -47,6 +47,37 @@
 1f9b5 | My leg hurts | Më dhemb këmba | maj leg hërts | my-leg-hurts | me-dhemb-kemba
 1fa91 | Can I sit down? | Mund të ulem? | ken aj sit daun | can-i-sit-down | mund-te-ulem
 1f691 | Call an ambulance! | Thirrni ambulancën! | kol ën émbjulëns | call-an-ambulance | thirrni-ambulancen
+= work | 1f4bc | Në punë
+1f44b | Good morning, everyone | Mirëmëngjes të gjithëve | gud mórning, évriuan | good-morning-everyone | miremengjes-te-gjitheve
+1f195 | I am new here | Jam e re këtu | aj em nju hiër | i-am-new-here | jam-e-re-ketu
+2753 | What should I do now? | Çfarë duhet të bëj tani? | uat shud aj du nau | what-should-i-do-now | cfare-duhet-te-bej-tani
+1f440 | Can you show me how? | Mund të më tregoni si bëhet? | ken ju shou mii hau | can-you-show-me-how | mund-te-me-tregoni-si-behet
+2705 | I have finished | Kam mbaruar | aj hev fínisht | i-have-finished | kam-mbaruar
+23f3 | I need more time | Më duhet më shumë kohë | aj niid mor tajm | i-need-more-time | me-duhet-me-shume-kohe
+1f9e4 | Where are the gloves? | Ku janë dorezat? | uer ar dhë glavz | where-are-the-gloves | ku-jane-dorezat
+1f9f9 | I will clean this | Do ta pastroj këtë | aj uill kliin dhis | i-will-clean-this | do-ta-pastroj-kete
+26a0-fe0f | Be careful! | Kujdes! | bii kérful | be-careful | kujdes
+1f527 | This is broken | Kjo është prishur | dhis iz bróuken | this-is-broken | kjo-eshte-prishur
+= boss | 1f91d | Me shefin dhe kolegët
+1f64b | Can I ask a question? | Mund të bëj një pyetje? | ken aj ask ë kuésçën | can-i-ask-a-question | mund-te-bej-nje-pyetje
+1f91d | Can I help you? | Mund t'ju ndihmoj? | ken aj help ju | can-i-help-you | mund-t-ju-ndihmoj
+1f44d | No problem | S'ka problem | nou próblëm | no-problem | s-ka-problem
+1f3c6 | Good job! | Punë shumë e mirë! | gud xhob | good-job | pune-shume-e-mire
+1f614 | Sorry, I am late | Më falni, u vonova | sóri, aj em lejt | sorry-i-am-late | me-falni-u-vonova
+1f605 | I made a mistake | Bëra një gabim | aj mejd ë mistéjk | i-made-a-mistake | bera-nje-gabim
+1f4de | I will call you later | Do t'ju telefonoj më vonë | aj uill kol ju léjtër | i-will-call-you-later | do-t-ju-telefonoj-me-vone
+1f4c5 | We have a meeting today | Sot kemi një mbledhje | ui hev ë míting tudéj | we-have-a-meeting-today | sot-kemi-nje-mbledhje
+1f44b | See you on Monday | Shihemi të hënën | sii ju on mándej | see-you-on-monday | shihemi-te-henen
+= hours | 23f0 | Orari dhe paga
+23f0 | What time do I start? | Në çfarë ore filloj? | uat tajm du aj start | what-time-do-i-start | ne-cfare-ore-filloj
+1f3c1 | What time do I finish? | Në çfarë ore mbaroj? | uat tajm du aj fínish | what-time-do-i-finish | ne-cfare-ore-mbaroj
+2615 | When is the break? | Kur është pushimi? | uen iz dhë brejk | when-is-the-break | kur-eshte-pushimi
+1f4c6 | Do I work tomorrow? | A punoj nesër? | du aj uërk tumórou | do-i-work-tomorrow | a-punoj-neser
+1f3d6-fe0f | I need a day off | Më duhet një ditë pushimi | aj niid ë dej of | i-need-a-day-off | me-duhet-nje-dite-pushimi
+1f912 | I am sick today | Sot jam e sëmurë | aj em sik tudéj | i-am-sick-today | sot-jam-e-semure
+1f4b5 | When do I get paid? | Kur paguhem? | uen du aj get pejd | when-do-i-get-paid | kur-paguhem
+270d-fe0f | Where do I sign? | Ku duhet të firmos? | uer du aj sajn | where-do-i-sign | ku-duhet-te-firmos
+1f3e0 | Can I go home now? | Mund të shkoj në shtëpi tani? | ken aj gou houm nau | can-i-go-home-now | mund-te-shkoj-ne-shtepi-tani
 = family | 1f475 | Familja
 1f475 | Grandmother | Gjyshe | grénd-madhër | grandmother | gjyshe
 1f474 | Grandfather | Gjysh | grénd-fadhër | grandfather | gjysh
