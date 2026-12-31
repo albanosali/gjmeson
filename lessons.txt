@@ -106,6 +106,12 @@
 1f9c5 | Onion | Qepë | ánjën
 1f955 | Carrot | Karotë | kérët
 
+= kitchen | 🍳 | Në kuzhinë
+🥄 | Spoon | Lugë | spuun
+🍴 | Fork | Pirun | fork
+🍽️ | Plate | Pjatë | plejt
+🔪 | Knife | Thikë | najf
+
 = house | 1f3e0 | Shtëpia
 1f3e0 | House | Shtëpi | haus
 1f6aa | Door | Derë | dor
