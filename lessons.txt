@@ -31,6 +31,40 @@
 2615 | Would you like some coffee? | A doni pak kafe? | uud ju lajk sam kófi
 1f44b | See you tomorrow | Shihemi nesër | sii ju tumórou
 
+= howareyou | 😊 | Si jeni dhe çfarë bëni?
+👋 | Hi, how are you today? | Tungjatjeta, si jeni sot? | haj, hau ar ju tudéj
+😊 | I am very well, thank you | Jam shumë mirë, faleminderit | aj em véri uell, thenk ju
+🫵 | And you? | Po ju? | end ju
+😐 | So-so | Kështu e ashtu | sóu-sou
+👪 | How is your family? | Si e keni familjen? | hau iz jor fémili
+🤔 | What are you doing? | Çfarë po bëni? | uat ar ju dúing
+🌅 | How was your day? | Si ju shkoi dita? | hau uoz jor dej
+🗓️ | What are you doing tomorrow? | Çfarë do të bëni nesër? | uat ar ju dúing tumórou
+🍀 | Have a nice day! | Ditën e mirë! | hev ë najs dej
+
+= job | 👷 | Puna dhe profesioni
+💼 | What do you do for work? | Çfarë pune bëni? | uat du ju du for uërk
+🏢 | Where do you work? | Ku punoni? | uer du ju uërk
+❤️ | Do you like your job? | A ju pëlqen puna? | du ju lajk jor xhob
+👩‍🏫 | I am a teacher | Jam mësuese | aj em ë tíçër
+👩‍⚕️ | I am a nurse | Jam infermiere | aj em ë nërs
+👩‍🍳 | I am a cook | Jam kuzhiniere | aj em ë kuk
+🧹 | I am a cleaner | Jam pastruese | aj em ë klíinër
+👷 | I am a builder | Jam ndërtues | aj em ë bíldër
+🏡 | I am retired | Jam në pension | aj em ritájërd
+
+= aboutyou | 👨‍👩‍👧‍👦 | Fëmijët, mosha dhe vendi
+💍 | Are you married? | A jeni e martuar? | ar ju mérid
+🧒 | Do you have children? | A keni fëmijë? | du ju hev çíldrën
+🔢 | How many children do you have? | Sa fëmijë keni? | hau méni çíldrën du ju hev
+✌️ | I have two children | Kam dy fëmijë | aj hev tuu çíldrën
+🎂 | How old are you? | Sa vjeç jeni? | hau ould ar ju
+👶 | How old are your children? | Sa vjeç janë fëmijët tuaj? | hau ould ar jor çíldrën
+👵 | I am seventy years old | Jam shtatëdhjetë vjeçe | aj em sévënti jiërs ould
+🌍 | How long have you lived here? | Sa kohë keni që jetoni këtu? | hau long hev ju livd hiër
+🏠 | I have lived here for ten years | Jetoj këtu prej dhjetë vjetësh | aj hev livd hiër for ten jiërs
+✈️ | I come from Albania | Vij nga Shqipëria | aj kam from Albéinia
+
 = phone | 1f4f6 | Telefoni dhe interneti
 1f4f6 | Can you help me with the Wi-Fi? | Mund të më ndihmoni me internetin? | ken ju help mii uith dhë uáj-faj
 1f511 | What is the Wi-Fi password? | Cili është fjalëkalimi i internetit? | uat iz dhë uáj-faj pásuërd

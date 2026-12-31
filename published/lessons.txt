@@ -20,6 +20,37 @@
 1f442 | Can you say it again? | Mund ta thoni përsëri? | ken ju sej it ëgén | can-you-say-it-again | mund-ta-thoni-perseri
 2615 | Would you like some coffee? | A doni pak kafe? | uud ju lajk sam kófi | would-you-like-some-coffee | a-doni-pak-kafe
 1f44b | See you tomorrow | Shihemi nesër | sii ju tumórou | see-you-tomorrow | shihemi-neser
+= howareyou | 1f60a | Si jeni dhe çfarë bëni?
+1f44b | Hi, how are you today? | Tungjatjeta, si jeni sot? | haj, hau ar ju tudéj | hi-how-are-you-today | tungjatjeta-si-jeni-sot
+1f60a | I am very well, thank you | Jam shumë mirë, faleminderit | aj em véri uell, thenk ju | i-am-very-well-thank-you | jam-shume-mire-faleminderit
+1faf5 | And you? | Po ju? | end ju | and-you | po-ju
+1f610 | So-so | Kështu e ashtu | sóu-sou | so-so | keshtu-e-ashtu
+1f46a | How is your family? | Si e keni familjen? | hau iz jor fémili | how-is-your-family | si-e-keni-familjen
+1f914 | What are you doing? | Çfarë po bëni? | uat ar ju dúing | what-are-you-doing | cfare-po-beni
+1f305 | How was your day? | Si ju shkoi dita? | hau uoz jor dej | how-was-your-day | si-ju-shkoi-dita
+1f5d3-fe0f | What are you doing tomorrow? | Çfarë do të bëni nesër? | uat ar ju dúing tumórou | what-are-you-doing-tomorrow | cfare-do-te-beni-neser
+1f340 | Have a nice day! | Ditën e mirë! | hev ë najs dej | have-a-nice-day | diten-e-mire
+= job | 1f477 | Puna dhe profesioni
+1f4bc | What do you do for work? | Çfarë pune bëni? | uat du ju du for uërk | what-do-you-do-for-work | cfare-pune-beni
+1f3e2 | Where do you work? | Ku punoni? | uer du ju uërk | where-do-you-work | ku-punoni
+2764-fe0f | Do you like your job? | A ju pëlqen puna? | du ju lajk jor xhob | do-you-like-your-job | a-ju-pelqen-puna
+1f469-200d-1f3eb | I am a teacher | Jam mësuese | aj em ë tíçër | i-am-a-teacher | jam-mesuese
+1f469-200d-2695-fe0f | I am a nurse | Jam infermiere | aj em ë nërs | i-am-a-nurse | jam-infermiere
+1f469-200d-1f373 | I am a cook | Jam kuzhiniere | aj em ë kuk | i-am-a-cook | jam-kuzhiniere
+1f9f9 | I am a cleaner | Jam pastruese | aj em ë klíinër | i-am-a-cleaner | jam-pastruese
+1f477 | I am a builder | Jam ndërtues | aj em ë bíldër | i-am-a-builder | jam-ndertues
+1f3e1 | I am retired | Jam në pension | aj em ritájërd | i-am-retired | jam-ne-pension
+= aboutyou | 1f468-200d-1f469-200d-1f467-200d-1f466 | Fëmijët, mosha dhe vendi
+1f48d | Are you married? | A jeni e martuar? | ar ju mérid | are-you-married | a-jeni-e-martuar
+1f9d2 | Do you have children? | A keni fëmijë? | du ju hev çíldrën | do-you-have-children | a-keni-femije
+1f522 | How many children do you have? | Sa fëmijë keni? | hau méni çíldrën du ju hev | how-many-children-do-you-have | sa-femije-keni
+270c-fe0f | I have two children | Kam dy fëmijë | aj hev tuu çíldrën | i-have-two-children | kam-dy-femije
+1f382 | How old are you? | Sa vjeç jeni? | hau ould ar ju | how-old-are-you | sa-vjec-jeni
+1f476 | How old are your children? | Sa vjeç janë fëmijët tuaj? | hau ould ar jor çíldrën | how-old-are-your-children | sa-vjec-jane-femijet-tuaj
+1f475 | I am seventy years old | Jam shtatëdhjetë vjeçe | aj em sévënti jiërs ould | i-am-seventy-years-old | jam-shtatedhjete-vjece
+1f30d | How long have you lived here? | Sa kohë keni që jetoni këtu? | hau long hev ju livd hiër | how-long-have-you-lived-here | sa-kohe-keni-qe-jetoni-ketu
+1f3e0 | I have lived here for ten years | Jetoj këtu prej dhjetë vjetësh | aj hev livd hiër for ten jiërs | i-have-lived-here-for-ten-years | jetoj-ketu-prej-dhjete-vjetesh
+2708-fe0f | I come from Albania | Vij nga Shqipëria | aj kam from Albéinia | i-come-from-albania | vij-nga-shqiperia
 = phone | 1f4f6 | Telefoni dhe interneti
 1f4f6 | Can you help me with the Wi-Fi? | Mund të më ndihmoni me internetin? | ken ju help mii uith dhë uáj-faj | can-you-help-me-with-the-wi-fi | mund-te-me-ndihmoni-me-internetin
 1f511 | What is the Wi-Fi password? | Cili është fjalëkalimi i internetit? | uat iz dhë uáj-faj pásuërd | what-is-the-wi-fi-password | cili-eshte-fjalekalimi-i-internetit
