@@ -1,0 +1,42 @@
+# After an edit to the word list, makes the recordings and publishes the lessons to the app.
+name: Publish lessons
+on:
+  push:
+    branches: [main]
+    paths: [lessons.txt, phrases.txt, "pictures/**", "tools/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: publish
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: tools/requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: |
+            .cache
+            ~/.cache/huggingface
+          key: voices-${{ hashFiles('tools/publish.py') }}
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install -r tools/requirements.txt
+      - run: python tools/publish.py | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
+      - name: Save the published lessons
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add published
+          git diff --cached --quiet && exit 0
+          git commit -m "Publish lessons: $(head -n 1 published/manifest.txt)"
+          git pull --rebase origin main
+          git push origin HEAD:main
