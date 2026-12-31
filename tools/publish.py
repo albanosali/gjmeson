@@ -122,10 +122,23 @@ def make_picture(code, target):
     im.quantize(256, method=Image.Quantize.FASTOCTREE).save(target, optimize=True)
 
 
+def number(match):
+    """70 becomes seventy, 25 becomes twentyfive: how the recognizer's digits are spoken."""
+    ones = ("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen "
+            "fifteen sixteen seventeen eighteen nineteen").split()
+    tens = "twenty thirty forty fifty sixty seventy eighty ninety".split()
+    n = int(match[0])
+    if n > 99:
+        return match[0]
+    return ones[n] if n < 20 else tens[n // 10 - 2] + (ones[n % 10] if n % 10 else "")
+
+
 def plain(text):
+    """The sounds of a text, however it is spelled: without case, signs, digits or spaces."""
     text = re.sub(r"[^\w ]", "", text.lower()).strip()
     text = text.replace("whats ", "what is ").replace("wi fi", "wifi").replace("head ache", "headache")
-    return SAME_SOUND.get(text, text)
+    text = SAME_SOUND.get(text, text)
+    return re.sub(r"\d+", number, text).replace(" ", "")
 
 
 def heard(raw):
@@ -164,7 +177,7 @@ def speak(job):
         if understood or heard(raw) == plain(text):
             understood = True
             break
-    if not understood and name.startswith("slow_"):
+    if not understood and name.startswith("slow_") and pace != NORMAL:
         # Slow down a clear recording at normal speed instead.
         return speak((lang, text, NORMAL, name))
     stretch = "atempo=0.7," if name.startswith("slow_") and pace == NORMAL else ""
