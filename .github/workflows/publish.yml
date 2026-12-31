@@ -12,10 +12,14 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
+      # Not actions/checkout: it cannot open a repository that uses SHA-256, as this one does.
+      - name: Get the lessons
+        run: |
+          gh auth setup-git
+          git clone --depth 1 --branch main "https://github.com/$GITHUB_REPOSITORY" .
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -38,5 +42,6 @@ jobs:
           git add published
           git diff --cached --quiet && exit 0
           git commit -m "Publish lessons: $(head -n 1 published/manifest.txt)"
+          git fetch --unshallow origin main || true
           git pull --rebase origin main
           git push origin HEAD:main
