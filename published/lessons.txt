@@ -254,3 +254,256 @@
 1f4de | Please call my family | Ju lutem, thirrni familjen time | pliiz kol maj fémili | please-call-my-family | ju-lutem-thirrni-familjen-time
 1f3e1 | I want to go home | Dua të shkoj në shtëpi | aj uant të gou houm | i-want-to-go-home | dua-te-shkoj-ne-shtepi
 1f91d | Nice to meet you | Gëzohem që u njohëm | najs të miit ju | nice-to-meet-you | gezohem-qe-u-njohem
+= people | 1f46b | Unë, ai, ajo, ne
+1f468 | He is a good man | Ai është burrë i mirë | hii iz ë gud men | he-is-a-good-man | ai-eshte-burre-i-mire
+1f469 | She is a strong woman | Ajo është grua e fortë | shii iz ë strong uúmën | she-is-a-strong-woman | ajo-eshte-grua-e-forte
+1f46b | We are good friends | Ne jemi miq të mirë | ui ar gud frends | we-are-good-friends | ne-jemi-miq-te-mire
+1f465 | They are nice people | Ata janë njerëz të mirë | dhej ar najs pípëll | they-are-nice-people | ata-jane-njerez-te-mire
+1f466 | His name is John | Ai quhet John | hiz nejm iz xhon | his-name-is-john | ai-quhet-john
+1f467 | Her name is Anna | Ajo quhet Ana | hër nejm iz éna | her-name-is-anna | ajo-quhet-ana
+1f3e0 | This is our house | Kjo është shtëpia jonë | dhis iz áuër haus | this-is-our-house | kjo-eshte-shtepia-jone
+1f697 | That is their car | Ajo është makina e tyre | dhet iz dher kar | that-is-their-car | ajo-eshte-makina-e-tyre
+1f464 | Who is that person? | Kush është ai person? | hu iz dhet përsën | who-is-that-person | kush-eshte-ai-person
+2764-fe0f | I love them all | I dua të gjithë | aj lav dhem ol | i-love-them-all | i-dua-te-gjithe
+= thinking | 1f914 | Mendimi im
+1f914 | I think so | Mendoj se po | aj think sou | i-think-so | mendoj-se-po
+1f645 | I don't think so | Nuk besoj | aj dount think sou | i-don-t-think-so | nuk-besoj
+1f44d | You are right | Keni të drejtë | ju ar rajt | you-are-right | keni-te-drejte
+1f44e | That is wrong | Kjo është gabim | dhet iz rong | that-is-wrong | kjo-eshte-gabim
+1f64f | I hope so | Shpresoj | aj houp sou | i-hope-so | shpresoj
+1f4a1 | That's a great idea | Ide shumë e mirë | dhets ë grejt ajdíë | that-s-a-great-idea | ide-shume-e-mire
+1f62e | Really? Are you sure? | Vërtet? Jeni e sigurt? | ríëli? ar ju shur | really-are-you-sure | vertet-jeni-e-sigurt
+1f937 | I don't know why | Nuk e di pse | aj dount nou uaj | i-don-t-know-why | nuk-e-di-pse
+1f4ac | What do you mean? | Çfarë doni të thoni? | uat du ju miin | what-do-you-mean | cfare-doni-te-thoni
+1f60c | It doesn't matter | Nuk ka rëndësi | it dázënt métër | it-doesn-t-matter | nuk-ka-rendesi
+= past | 1f4d6 | Dikur dhe dje
+1f476 | I was born in a small town | U linda në një qytet të vogël | aj uoz born in ë smol taun | i-was-born-in-a-small-town | u-linda-ne-nje-qytet-te-vogel
+1f60a | We were very happy | Ishim shumë të lumtur | ui uër véri hépi | we-were-very-happy | ishim-shume-te-lumtur
+1f3eb | I went to school there | Shkova në shkollë atje | aj uent të skuul dher | i-went-to-school-there | shkova-ne-shkolle-atje
+1f389 | We had a lot of fun | U kënaqëm shumë | ui hed ë lot ov fan | we-had-a-lot-of-fun | u-kenaqem-shume
+2708-fe0f | I came here last year | Erdha këtu vitin e kaluar | aj kejm hiër last jiër | i-came-here-last-year | erdha-ketu-vitin-e-kaluar
+1f440 | I saw him yesterday | E pashë atë dje | aj so him jéstërdej | i-saw-him-yesterday | e-pashe-ate-dje
+1f442 | She told me everything | Ajo më tregoi gjithçka | shii tould mii évrithing | she-told-me-everything | ajo-me-tregoi-gjithcka
+1f937 | I didn't know that | Nuk e dija këtë | aj dídënt nou dhet | i-didn-t-know-that | nuk-e-dija-kete
+23f3 | It was a long time ago | Ka qenë shumë kohë më parë | it uoz ë long tajm ëgóu | it-was-a-long-time-ago | ka-qene-shume-kohe-me-pare
+1f372 | I made this myself | E bëra vetë këtë | aj mejd dhis majsélf | i-made-this-myself | e-bera-vete-kete
+= future | 1f52e | Do të bëj
+1f51c | I will do it soon | Do ta bëj së shpejti | aj uill du it suun | i-will-do-it-soon | do-ta-bej-se-shpejti
+1f3e1 | I am going home now | Po shkoj në shtëpi tani | aj em góing houm nau | i-am-going-home-now | po-shkoj-ne-shtepi-tani
+1f4de | I'll call you back | Do t'ju telefonoj përsëri | ajll kol ju bek | i-ll-call-you-back | do-t-ju-telefonoj-perseri
+1f319 | We could go tonight | Mund të shkojmë sonte | ui kud gou tunájt | we-could-go-tonight | mund-te-shkojme-sonte
+1f5d3-fe0f | Maybe next week | Ndoshta javën tjetër | méjbi nekst uiik | maybe-next-week | ndoshta-javen-tjeter
+1f91e | I hope you will come | Shpresoj se do të vini | aj houp ju uill kam | i-hope-you-will-come | shpresoj-se-do-te-vini
+1f6ab | I won't do that again | Nuk do ta bëj më | aj uount du dhet ëgén | i-won-t-do-that-again | nuk-do-ta-bej-me
+1f475 | I want to see my family | Dua të shoh familjen time | aj uant të sii maj fémili | i-want-to-see-my-family | dua-te-shoh-familjen-time
+1f9f3 | They are coming on Friday | Ata vijnë të premten | dhej ar káming on frájdej | they-are-coming-on-friday | ata-vijne-te-premten
+1f381 | This is for you | Kjo është për ju | dhis iz for ju | this-is-for-you | kjo-eshte-per-ju
+= because | 1f517 | Sepse, por, nëse
+1f634 | I'm tired because I worked today | Jam e lodhur sepse punova sot | ajm tájërd bikóz aj uërkt tudéj | i-m-tired-because-i-worked-today | jam-e-lodhur-sepse-punova-sot
+2615 | Tea or coffee? | Çaj apo kafe? | tii or kófi | tea-or-coffee | caj-apo-kafe
+1f327-fe0f | If it rains, I stay home | Nëse bie shi, rri në shtëpi | if it rejnz, aj stej houm | if-it-rains-i-stay-home | nese-bie-shi-rri-ne-shtepi
+1f4b5 | It is nice but expensive | Është e bukur, por e shtrenjtë | it iz najs bat ekspénsiv | it-is-nice-but-expensive | eshte-e-bukur-por-e-shtrenjte
+23f0 | Wait until I come back | Prisni derisa të kthehem | uejt antíll aj kam bek | wait-until-i-come-back | prisni-derisa-te-kthehem
+1f37d-fe0f | We eat before we go | Hamë para se të ikim | ui iit bifór ui gou | we-eat-before-we-go | hame-para-se-te-ikim
+1f6cf-fe0f | After that, I went to bed | Pas kësaj shkova të fle | áftër dhet, aj uent të bed | after-that-i-went-to-bed | pas-kesaj-shkova-te-fle
+1f46d | You can come with us | Mund të vini me ne | ju ken kam uith as | you-can-come-with-us | mund-te-vini-me-ne
+1f3c3 | I can't go without you | Nuk mund të shkoj pa ju | aj kent gou uitháut ju | i-can-t-go-without-you | nuk-mund-te-shkoj-pa-ju
+1f9c2 | I like it with more salt | Më pëlqen me më shumë kripë | aj lajk it uith mor solt | i-like-it-with-more-salt | me-pelqen-me-me-shume-kripe
+= where | 1f4cd | Ku është?
+1f4e6 | It is in the box | Është në kuti | it iz in dhë boks | it-is-in-the-box | eshte-ne-kuti
+1f6cb-fe0f | It is on the sofa | Është mbi divan | it iz on dhë sóufa | it-is-on-the-sofa | eshte-mbi-divan
+1fa91 | Look under the chair | Shikoni nën karrige | luk ándër dhë çer | look-under-the-chair | shikoni-nen-karrige
+2b06-fe0f | It is up there | Është atje lart | it iz ap dher | it-is-up-there | eshte-atje-lart
+2b07-fe0f | Go down and turn left | Zbrisni dhe kthehuni majtas | gou daun end tërn left | go-down-and-turn-left | zbrisni-dhe-kthehuni-majtas
+27a1-fe0f | It is on the right side | Është në anën e djathtë | it iz on dhë rajt sajd | it-is-on-the-right-side | eshte-ne-anen-e-djathte
+1f3ea | It is near the shop | Është afër dyqanit | it iz niër dhë shop | it-is-near-the-shop | eshte-afer-dyqanit
+1f333 | The dog is outside | Qeni është jashtë | dhë dog iz autsájd | the-dog-is-outside | qeni-eshte-jashte
+1f5fa-fe0f | Is it far from here? | A është larg nga këtu? | iz it far from hiër | is-it-far-from-here | a-eshte-larg-nga-ketu
+1f3e6 | It's between the bank and the school | Është midis bankës dhe shkollës | its bituíin dhë benk end dhë skuul | it-s-between-the-bank-and-the-school | eshte-midis-bankes-dhe-shkolles
+= time | 1f570-fe0f | Koha dhe ditët
+1f305 | I get up early every day | Zgjohem herët çdo ditë | aj get ap ërli évri dej | i-get-up-early-every-day | zgjohem-heret-cdo-dite
+1f306 | I am always home at night | Natën jam gjithmonë në shtëpi | aj em ólwejz houm et najt | i-am-always-home-at-night | naten-jam-gjithmone-ne-shtepi
+1f6ad | I never smoke | Nuk pi kurrë duhan | aj névër smouk | i-never-smoke | nuk-pi-kurre-duhan
+1f501 | We often talk on the phone | Flasim shpesh në telefon | ui ófën tok on dhë foun | we-often-talk-on-the-phone | flasim-shpesh-ne-telefon
+1f55b | It's already late | Tashmë është vonë | its olrédi lejt | it-s-already-late | tashme-eshte-vone
+1f550 | Just a few more minutes | Edhe pak minuta | xhast ë fju mor mínits | just-a-few-more-minutes | edhe-pak-minuta
+1f4c5 | I was here last month | Isha këtu muajin e kaluar | aj uoz hiër last manth | i-was-here-last-month | isha-ketu-muajin-e-kaluar
+1f386 | Happy New Year! | Gëzuar Vitin e Ri! | hépi nju jiër | happy-new-year | gezuar-vitin-e-ri
+2600-fe0f | It was the best day of my life | Ishte dita më e bukur e jetës sime | it uoz dhë best dej ov maj lajf | it-was-the-best-day-of-my-life | ishte-dita-me-e-bukur-e-jetes-sime
+1f947 | This is my first time here | Jam këtu për herë të parë | dhis iz maj fërst tajm hiër | this-is-my-first-time-here | jam-ketu-per-here-te-pare
+= helping | 1f198 | Ju lutem, më ndihmoni
+1f50e | I can't find my bag | Nuk e gjej çantën time | aj kent fajnd maj beg | i-can-t-find-my-bag | nuk-e-gjej-canten-time
+1f453 | I need my glasses to read | Më duhen syzet për të lexuar | aj niid maj glésis të riid | i-need-my-glasses-to-read | me-duhen-syzet-per-te-lexuar
+1faf4 | Can you give me that? | Mund të ma jepni atë? | ken ju giv mii dhet | can-you-give-me-that | mund-te-ma-jepni-ate
+270d-fe0f | Could you write it down? | Mund ta shkruani? | kud ju rajt it daun | could-you-write-it-down | mund-ta-shkruani
+1f6aa | Please open the door | Ju lutem, hapni derën | pliiz óupën dhë dor | please-open-the-door | ju-lutem-hapni-deren
+1fa9f | Please close the window | Ju lutem, mbyllni dritaren | pliiz klouz dhë uíndou | please-close-the-window | ju-lutem-mbyllni-dritaren
+1f4fa | Turn off the TV | Fikeni televizorin | tërn of dhë tii-vii | turn-off-the-tv | fikeni-televizorin
+1f6d1 | Stop here, please | Ndaloni këtu, ju lutem | stop hiër, pliiz | stop-here-please | ndaloni-ketu-ju-lutem
+231b | Wait for me! | Më prisni! | uejt for mii | wait-for-me | me-prisni
+1fac2 | Thanks for your help | Faleminderit për ndihmën | thenks for jor help | thanks-for-your-help | faleminderit-per-ndihmen
+= things | 1f9fa | Ky, ajo, gjëra
+1f449 | What is this thing? | Çfarë është kjo gjë? | uat iz dhis thing | what-is-this-thing | cfare-eshte-kjo-gje
+1f34e | I want the other one | Dua tjetrën | aj uant dhë ádhër uan | i-want-the-other-one | dua-tjetren
+1f967 | Is there any food left? | Ka mbetur ndonjë ushqim? | iz dher éni fuud left | is-there-any-food-left | ka-mbetur-ndonje-ushqim
+1fad9 | There is nothing in it | Nuk ka asgjë brenda | dher iz náthing in it | there-is-nothing-in-it | nuk-ka-asgje-brenda
+1f9e6 | These are too big | Këto janë shumë të mëdha | dhiiz ar tuu big | these-are-too-big | keto-jane-shume-te-medha
+1f45f | Those shoes are old | Ato këpucë janë të vjetra | dhouz shuuz ar ould | those-shoes-are-old | ato-kepuce-jane-te-vjetra
+1f3a8 | Which color do you like? | Cila ngjyrë ju pëlqen? | uiç kálër du ju lajk | which-color-do-you-like | cila-ngjyre-ju-pelqen
+1f50d | I'm looking for something | Po kërkoj diçka | ajm lúking for sámthing | i-m-looking-for-something | po-kerkoj-dicka
+267b-fe0f | They are both the same | Të dyja janë njësoj | dhej ar bouth dhë sejm | they-are-both-the-same | te-dyja-jane-njesoj
+1f6cd-fe0f | I don't need anything else | Nuk më duhet asgjë tjetër | aj dount niid énithing els | i-don-t-need-anything-else | nuk-me-duhet-asgje-tjeter
+= feelings | 1f970 | Ndjenjat
+1f970 | I miss you so much | Më merr malli shumë për ju | aj mis ju sou maç | i-miss-you-so-much | me-merr-malli-shume-per-ju
+1f622 | Why are you sad? | Pse jeni e mërzitur? | uaj ar ju sed | why-are-you-sad | pse-jeni-e-merzitur
+1f628 | Don't be afraid | Mos kini frikë | dount bii ëfréjd | don-t-be-afraid | mos-kini-frike
+1f60c | I feel better now | Tani ndihem më mirë | aj fiil bétër nau | i-feel-better-now | tani-ndihem-me-mire
+1f620 | He was angry with me | Ai ishte i zemëruar me mua | hii uoz éngri uith mii | he-was-angry-with-me | ai-ishte-i-zemeruar-me-mua
+1f973 | I'm so happy for you | Gëzohem shumë për ju | ajm sou hépi for ju | i-m-so-happy-for-you | gezohem-shume-per-ju
+1f9d8 | Everything will be okay | Gjithçka do të shkojë mirë | évrithing uill bii oukéj | everything-will-be-okay | gjithcka-do-te-shkoje-mire
+1f4aa | You can do it! | Mund t'ia dilni! | ju ken du it | you-can-do-it | mund-t-ia-dilni
+1f60d | You look beautiful | Dukeni e bukur | ju luk bjútifull | you-look-beautiful | dukeni-e-bukur
+1f92d | That was so funny | Ishte shumë për të qeshur | dhet uoz sou fáni | that-was-so-funny | ishte-shume-per-te-qeshur
+= stories | 1f5e8-fe0f | Tregoj një histori
+1f442 | Have you ever heard this story? | E keni dëgjuar ndonjëherë këtë histori? | hev ju évër hërd dhis stóri | have-you-ever-heard-this-story | e-keni-degjuar-ndonjehere-kete-histori
+1f4fa | I watched it on TV | E pashë në televizor | aj uoçt it on tii-vii | i-watched-it-on-tv | e-pashe-ne-televizor
+1f4f0 | Did you see the news? | I patë lajmet? | did ju sii dhë njuz | did-you-see-the-news | i-pate-lajmet
+1f468 | He said he would come | Ai tha se do të vinte | hii sed hii uud kam | he-said-he-would-come | ai-tha-se-do-te-vinte
+1f469 | She asked about you | Ajo pyeti për ju | shii askt ëbáut ju | she-asked-about-you | ajo-pyeti-per-ju
+1f4ad | I thought you knew | Mendova se e dinit | aj thot ju nju | i-thought-you-knew | mendova-se-e-dinit
+1f632 | Something bad happened | Ndodhi diçka e keqe | sámthing bed hépënd | something-bad-happened | ndodhi-dicka-e-keqe
+1f697 | Someone took my car | Dikush ma mori makinën | sámuan tuk maj kar | someone-took-my-car | dikush-ma-mori-makinen
+1f3c1 | That's how it ended | Kështu përfundoi | dhets hau it éndid | that-s-how-it-ended | keshtu-perfundoi
+1f92b | Don't tell anyone | Mos i tregoni askujt | dount tell éniuan | don-t-tell-anyone | mos-i-tregoni-askujt
+= talking | 1f5e3-fe0f | Fjalë të vogla në bisedë
+1f44c | Yeah, of course | Po, sigurisht | jeë, ov kors | yeah-of-course | po-sigurisht
+1f44b | Oh, hello again! | Oh, përshëndetje përsëri! | ou, helóu ëgén | oh-hello-again | oh-pershendetje-perseri
+1f440 | Look at that! | Shikoni atë! | luk et dhet | look-at-that | shikoni-ate
+1f6b6 | Let's go! | Shkojmë! | lets gou | let-s-go | shkojme
+1f9cf | Listen to me, please | Më dëgjoni, ju lutem | lísën të mii, pliiz | listen-to-me-please | me-degjoni-ju-lutem
+1f91d | Well, it depends | Epo, varet | uell, it dipénds | well-it-depends | epo-varet
+1f642 | I'm just saying | Thjesht po them | ajm xhast séjing | i-m-just-saying | thjesht-po-them
+1f197 | That's enough, thanks | Mjafton, faleminderit | dhets ináf, thenks | that-s-enough-thanks | mjafton-faleminderit
+1f6aa | I have to go now | Duhet të iki tani | aj hev të gou nau | i-have-to-go-now | duhet-te-iki-tani
+1f6cc | Good night, sleep well | Natën e mirë, gjumë të ëmbël | gud najt, sliip uell | good-night-sleep-well | naten-e-mire-gjume-te-embel
+= ability | 1f4aa | Mund, duhet, lejohet
+1f3ca | I can swim a little | Di të notoj pak | aj ken suim ë lítëll | i-can-swim-a-little | di-te-notoj-pak
+1f697 | I can't drive | Nuk di të ngas makinën | aj kent drajv | i-can-t-drive | nuk-di-te-ngas-makinen
+1f36c | You should eat less sugar | Duhet të hani më pak sheqer | ju shud iit les shúgër | you-should-eat-less-sugar | duhet-te-hani-me-pak-sheqer
+1f3e5 | You must see a doctor | Duhet të shkoni te mjeku | ju mast sii ë dóktër | you-must-see-a-doctor | duhet-te-shkoni-te-mjeku
+1fa91 | May I sit here? | A mund të ulem këtu? | mej aj sit hiër | may-i-sit-here | a-mund-te-ulem-ketu
+1f4d6 | I want to learn English | Dua të mësoj anglisht | aj uant të lërn ínglish | i-want-to-learn-english | dua-te-mesoj-anglisht
+1f3a7 | I'm trying to understand | Po përpiqem të kuptoj | ajm trájing të andërsténd | i-m-trying-to-understand | po-perpiqem-te-kuptoj
+1f6ab | You don't have to pay | Nuk keni pse të paguani | ju dount hev të pej | you-don-t-have-to-pay | nuk-keni-pse-te-paguani
+1f510 | I couldn't open it | Nuk munda ta hapja | aj kúdënt óupën it | i-couldn-t-open-it | nuk-munda-ta-hapja
+1f5dd-fe0f | We need to keep it safe | Duhet ta ruajmë mirë | ui niid të kiip it sejf | we-need-to-keep-it-safe | duhet-ta-ruajme-mire
+= comparing | 1f4cf | Më i madh, më i mirë
+1f418 | It is very big | Është shumë i madh | it iz véri big | it-is-very-big | eshte-shume-i-madh
+1f42d | It is too small | Është shumë i vogël | it iz tuu smol | it-is-too-small | eshte-shume-i-vogel
+1f947 | This one is better | Kjo është më e mirë | dhis uan iz bétër | this-one-is-better | kjo-eshte-me-e-mire
+1f3c6 | It's the best in the world | Është më i miri në botë | its dhë best in dhë uërld | it-s-the-best-in-the-world | eshte-me-i-miri-ne-bote
+1f9ca | It was colder than today | Ishte më ftohtë se sot | it uoz kóuldër dhen tudéj | it-was-colder-than-today | ishte-me-ftohte-se-sot
+1f4c8 | We need more people | Na duhen më shumë njerëz | ui niid mor pípëll | we-need-more-people | na-duhen-me-shume-njerez
+1f9e9 | It's not as hard as it looks | Nuk është aq e vështirë sa duket | its not ez hard ez it luks | it-s-not-as-hard-as-it-looks | nuk-eshte-aq-e-veshtire-sa-duket
+1f370 | Only half, please | Vetëm gjysmën, ju lutem | óunli haf, pliiz | only-half-please | vetem-gjysmen-ju-lutem
+1f308 | They are very different | Janë shumë të ndryshme | dhej ar véri dífrënt | they-are-very-different | jane-shume-te-ndryshme
+1f51d | The top of the house is high | Maja e shtëpisë është e lartë | dhë top ov dhë haus iz haj | the-top-of-the-house-is-high | maja-e-shtepise-eshte-e-larte
+= living | 1f3e1 | Jeta në shtëpi
+1f6c1 | The water is running | Uji po rrjedh | dhë uótër iz ráning | the-water-is-running | uji-po-rrjedh
+1f9f9 | I do the house work myself | Punët e shtëpisë i bëj vetë | aj du dhë haus uërk majsélf | i-do-the-house-work-myself | punet-e-shtepise-i-bej-vete
+1f372 | I'm making dinner | Po gatuaj darkën | ajm méjking dínër | i-m-making-dinner | po-gatuaj-darken
+1f37d-fe0f | Dinner is ready, come and eat | Darka është gati, ejani të hani | dínër iz rédi, kam end iit | dinner-is-ready-come-and-eat | darka-eshte-gati-ejani-te-hani
+1f4fa | The kids are watching TV | Fëmijët po shohin televizor | dhë kids ar uóçing tii-vii | the-kids-are-watching-tv | femijet-po-shohin-televizor
+1f3b2 | The children play together | Fëmijët luajnë së bashku | dhë çíldrën plej tugédhër | the-children-play-together | femijet-luajne-se-bashku
+1f4a1 | Leave the light on | Lëreni dritën ndezur | liiv dhë lajt on | leave-the-light-on | lereni-driten-ndezur
+1f5d1-fe0f | Take this out, please | Nxirreni këtë jashtë, ju lutem | tejk dhis aut, pliiz | take-this-out-please | nxirreni-kete-jashte-ju-lutem
+1f3b5 | I love this music | Më pëlqen shumë kjo muzikë | aj lav dhis mjúzik | i-love-this-music | me-pelqen-shume-kjo-muzike
+1f525 | It's getting hot in here | Po bëhet vapë këtu brenda | its géting hot in hiër | it-s-getting-hot-in-here | po-behet-vape-ketu-brenda
+= citylife | 1f3d9-fe0f | Qyteti dhe shërbimet
+1f68c | Does this bus go to the city? | A shkon ky autobus në qytet? | daz dhis bas gou të dhë síti | does-this-bus-go-to-the-city | a-shkon-ky-autobus-ne-qytet
+1f68f | Where is the next stop? | Ku është ndalesa tjetër? | uer iz dhë nekst stop | where-is-the-next-stop | ku-eshte-ndalesa-tjeter
+1f6e3-fe0f | It's on the main street | Është në rrugën kryesore | its on dhë mejn striit | it-s-on-the-main-street | eshte-ne-rrugen-kryesore
+1f3db-fe0f | The public office is closed | Zyra publike është e mbyllur | dhë páblik ófis iz klouzd | the-public-office-is-closed | zyra-publike-eshte-e-mbyllur
+1f3e7 | I need some money from the bank | Më duhen ca para nga banka | aj niid sam máni from dhë benk | i-need-some-money-from-the-bank | me-duhen-ca-para-nga-banka
+1f3e5 | The health center is open | Qendra shëndetësore është e hapur | dhë helth séntër iz óupën | the-health-center-is-open | qendra-shendetesore-eshte-e-hapur
+1f4cd | This is the right place | Ky është vendi i duhur | dhis iz dhë rajt plejs | this-is-the-right-place | ky-eshte-vendi-i-duhur
+1f3ab | I have a problem with my card | Kam një problem me kartën | aj hev ë próblëm uith maj kard | i-have-a-problem-with-my-card | kam-nje-problem-me-karten
+1f46e | Call the police, it's an emergency | Thirrni policinë, është urgjencë | kol dhë pëlíis, its ën imërxhënsi | call-the-police-it-s-an-emergency | thirrni-policine-eshte-urgjence
+1f9fe | I need more information | Më duhen më shumë të dhëna | aj niid mor infërméjshën | i-need-more-information | me-duhen-me-shume-te-dhena
+= country | 1f30d | Vendi dhe bota
+1f3d4-fe0f | My country is beautiful | Vendi im është i bukur | maj kántri iz bjútifull | my-country-is-beautiful | vendi-im-eshte-i-bukur
+1f3e0 | My house is in the south | Shtëpia ime është në jug | maj haus iz in dhë sauth | my-house-is-in-the-south | shtepia-ime-eshte-ne-jug
+1f9ed | They live in the north | Ata jetojnë në veri | dhej liv in dhë north | they-live-in-the-north | ata-jetojne-ne-veri
+1f1fa-1f1f8 | He lives in the United States | Ai jeton në Shtetet e Bashkuara | hii livz in dhë junájtid stejts | he-lives-in-the-united-states | ai-jeton-ne-shtetet-e-bashkuara
+1f3db-fe0f | The government changed the law | Qeveria ndryshoi ligjin | dhë gávërnmënt çejnxhd dhë lo | the-government-changed-the-law | qeveria-ndryshoi-ligjin
+1f54a-fe0f | The war is over | Lufta mbaroi | dhë uor iz óuvër | the-war-is-over | lufta-mbaroi
+26ea | I believe in God | Besoj në Zot | aj bilíiv in god | i-believe-in-god | besoj-ne-zot
+1f5f3-fe0f | The new president said that | Këtë e tha presidenti i ri | dhë nju prézidënt sed dhet | the-new-president-said-that | kete-e-tha-presidenti-i-ri
+1f30e | The whole world is talking | Po flet e gjithë bota | dhë houll uërld iz tóking | the-whole-world-is-talking | po-flet-e-gjithe-bota
+1f468-200d-1f469-200d-1f467 | Many families left the country | Shumë familje u larguan nga vendi | méni fémiliz left dhë kántri | many-families-left-the-country | shume-familje-u-larguan-nga-vendi
+= learning | 1f4da | Mësoj dhe pyes
+1f170-fe0f | What does this word mean? | Çfarë do të thotë kjo fjalë? | uat daz dhis uërd miin | what-does-this-word-mean | cfare-do-te-thote-kjo-fjale
+1f5e3-fe0f | How do you say it in English? | Si thuhet në anglisht? | hau du ju sej it in ínglish | how-do-you-say-it-in-english | si-thuhet-ne-anglisht
+1f4d6 | I'm reading a good book | Po lexoj një libër të mirë | ajm ríiding ë gud buk | i-m-reading-a-good-book | po-lexoj-nje-liber-te-mire
+1f3eb | My son is at university | Djali im është në universitet | maj san iz et junivërsiti | my-son-is-at-university | djali-im-eshte-ne-universitet
+1f469-200d-1f3eb | The class starts at nine | Mësimi fillon në orën nëntë | dhë klas starts et najn | the-class-starts-at-nine | mesimi-fillon-ne-oren-nente
+2753 | Any other questions? | Ka pyetje të tjera? | éni ádhër kuésçëns | any-other-questions | ka-pyetje-te-tjera
+1f9e0 | I can't remember the name | Nuk më kujtohet emri | aj kent rimémbër dhë nejm | i-can-t-remember-the-name | nuk-me-kujtohet-emri
+2705 | Yes, I got it | Po, e kuptova | jes, aj got it | yes-i-got-it | po-e-kuptova
+1f524 | Show me an example | Më tregoni një shembull | shou mii ën egzámpëll | show-me-an-example | me-tregoni-nje-shembull
+1f4af | You did a great job | Bëtë punë të shkëlqyer | ju did ë grejt xhob | you-did-a-great-job | bete-pune-te-shkelqyer
+= plans | 1f4dd | Ftesa dhe plane
+2615 | Do you want to come over? | Doni të vini nga ne? | du ju uant të kam óuvër | do-you-want-to-come-over | doni-te-vini-nga-ne
+1f382 | It's my birthday this week | Këtë javë kam ditëlindjen | its maj bërthdej dhis uiik | it-s-my-birthday-this-week | kete-jave-kam-ditelindjen
+1f377 | We're having a party | Po bëjmë një festë | uir héving ë párti | we-re-having-a-party | po-bejme-nje-feste
+1f6b6 | Do you want to go for a walk? | Doni të dalim për një shëtitje? | du ju uant të gou for ë uok | do-you-want-to-go-for-a-walk | doni-te-dalim-per-nje-shetitje
+1f3ac | What time does the show start? | Në ç'orë fillon shfaqja? | uat tajm daz dhë shou start | what-time-does-the-show-start | ne-c-ore-fillon-shfaqja
+1f465 | Is anyone else coming? | Vjen edhe dikush tjetër? | iz éniuan els káming | is-anyone-else-coming | vjen-edhe-dikush-tjeter
+1f937 | It's up to you | Si të doni ju | its ap të ju | it-s-up-to-you | si-te-doni-ju
+1f556 | I'll be there at seven | Do të jem atje në orën shtatë | ajll bii dher et séven | i-ll-be-there-at-seven | do-te-jem-atje-ne-oren-shtate
+1f3e0 | Make yourself at home | Ndihuni si në shtëpinë tuaj | mejk jorsélf et houm | make-yourself-at-home | ndihuni-si-ne-shtepine-tuaj
+1f697 | Can you drive me home? | Mund të më çoni në shtëpi? | ken ju drajv mii houm | can-you-drive-me-home | mund-te-me-coni-ne-shtepi
+= business | 1f3e2 | Puna, paratë, letrat
+1f3e2 | He works for a big company | Ai punon për një kompani të madhe | hii uërks for ë big kámpëni | he-works-for-a-big-company | ai-punon-per-nje-kompani-te-madhe
+1f4bc | She has her own business | Ajo ka biznesin e saj | shii hez hër oun bíznis | she-has-her-own-business | ajo-ka-biznesin-e-saj
+1f4e7 | I sent you the report | Ju dërgova raportin | aj sent ju dhë ripórt | i-sent-you-the-report | ju-dergova-raportin
+1f9d1-200d-1f4bb | It's on the computer system | Është në sistemin e kompjuterit | its on dhë këmpjútër sístëm | it-s-on-the-computer-system | eshte-ne-sistemin-e-kompjuterit
+1f4ca | The price is going up | Çmimi po rritet | dhë prajs iz góing ap | the-price-is-going-up | cmimi-po-rritet
+1f4dd | Read this before you sign | Lexojeni para se të firmosni | riid dhis bifór ju sajn | read-this-before-you-sign | lexojeni-para-se-te-firmosni
+23f1-fe0f | I work full time | Punoj me orar të plotë | aj uërk full tajm | i-work-full-time | punoj-me-orar-te-plote
+1f465 | Our team did well | Ekipi ynë ia doli mirë | áuër tiim did uell | our-team-did-well | ekipi-yne-ia-doli-mire
+1f522 | What is your number? | Cili është numri juaj? | uat iz jor námbër | what-is-your-number | cili-eshte-numri-juaj
+1f4b0 | They want three million | Duan tre milionë | dhej uant thrii míliën | they-want-three-million | duan-tre-milione
+= relatives | 1f46a | Familja dhe të afërmit
+1f469 | My mom was a great cook | Mamaja ime gatuante shumë mirë | maj mom uoz ë grejt kuk | my-mom-was-a-great-cook | mamaja-ime-gatuante-shume-mire
+1f468 | His dad is at work | Babai i tij është në punë | hiz ded iz et uërk | his-dad-is-at-work | babai-i-tij-eshte-ne-pune
+1f935 | My husband is waiting for me | Burri im po më pret | maj házbënd iz uéjting for mii | my-husband-is-waiting-for-me | burri-im-po-me-pret
+1f470 | His wife is very kind | Gruaja e tij është shumë e sjellshme | hiz uajf iz véri kajnd | his-wife-is-very-kind | gruaja-e-tij-eshte-shume-e-sjellshme
+1f466 | My brother lives there | Vëllai im jeton atje | maj brádhër livz dher | my-brother-lives-there | vellai-im-jeton-atje
+1f467 | Her sister called me | Motra e saj më telefonoi | hër sístër kold mii | her-sister-called-me | motra-e-saj-me-telefonoi
+1f476 | My daughter had a baby | Vajza ime lindi një fëmijë | maj dótër hed ë béjbi | my-daughter-had-a-baby | vajza-ime-lindi-nje-femije
+1f474 | My father died years ago | Babai im vdiq vite më parë | maj fádhër dajd jiërs ëgóu | my-father-died-years-ago | babai-im-vdiq-vite-me-pare
+1f491 | They got married last month | U martuan muajin e kaluar | dhej got mérid last manth | they-got-married-last-month | u-martuan-muajin-e-kaluar
+1f49e | We have been together for fifty years | Kemi pesëdhjetë vjet bashkë | ui hev biin tugédhër for fífti jiërs | we-have-been-together-for-fifty-years | kemi-pesedhjete-vjet-bashke
+= polite | 1f3a9 | Me mirësjellje
+1f64b | Excuse me, sir | Më falni, zotëri | ekskjúz mii, sër | excuse-me-sir | me-falni-zoteri
+1f6aa | Welcome, come in! | Mirë se vini, hyni! | uélkëm, kam in | welcome-come-in | mire-se-vini-hyni
+1f964 | Something to drink? | Diçka për të pirë? | sámthing të drink | something-to-drink | dicka-per-te-pire
+2615 | Another coffee? | Edhe një kafe? | ënádhër kófi | another-coffee | edhe-nje-kafe
+1f642 | You're welcome | S'ka përse | jor uélkëm | you-re-welcome | s-ka-perse
+1faf6 | That's very kind of you | Jeni shumë i sjellshëm | dhets véri kajnd ov ju | that-s-very-kind-of-you | jeni-shume-i-sjellshem
+1f3c3 | Sorry, I'm in a hurry | Më falni, nxitoj | sóri, ajm in ë hári | sorry-i-m-in-a-hurry | me-falni-nxitoj
+1f910 | Never mind | S'ka gjë | névër majnd | never-mind | s-ka-gje
+1f337 | Say hi to your family | Të fala familjes | sej haj të jor fémili | say-hi-to-your-family | te-fala-familjes
+1f697 | Take care on the road | Kujdes rrugës | tejk ker on dhë roud | take-care-on-the-road | kujdes-rruges
+= reactions | 1f632 | Kur ndodh diçka
+1f44b | Hey, guys! | Ej, njerëz! | hej, gajz | hey-guys | ej-njerez
+1f632 | Oh my God, what happened? | O Zot, çfarë ndodhi? | ou maj god, uat hépënd | oh-my-god-what-happened | o-zot-cfare-ndodhi
+1f915 | Are you hurt? | A u vratë? | ar ju hërt | are-you-hurt | a-u-vrate
+1fa78 | I cut my hand | Preva dorën | aj kat maj hend | i-cut-my-hand | preva-doren
+1f525 | There is a fire! | Ka zjarr! | dher iz ë fájër | there-is-a-fire | ka-zjarr
+1f5dd-fe0f | I lost my key, then I found it | Humba çelësin, pastaj e gjeta | aj lost maj kii, dhen aj faund it | i-lost-my-key-then-i-found-it | humba-celesin-pastaj-e-gjeta
+1f635 | That's crazy! | Kjo është çmenduri! | dhets kréjzi | that-s-crazy | kjo-eshte-cmenduri
+1f91e | Good luck! | Fat të mbarë! | gud lak | good-luck | fat-te-mbare
+1f914 | I guess it might be true | Mbase është e vërtetë | aj ges it majt bii truu | i-guess-it-might-be-true | mbase-eshte-e-vertete
+1f60c | Don't worry, it's all done | Mos u shqetësoni, u krye | dount uári, its ol dan | don-t-worry-it-s-all-done | mos-u-shqetesoni-u-krye

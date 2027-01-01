@@ -29,6 +29,9 @@ To use your own picture, put `name.png` in `pictures/` and write `name` instead 
 
 Everything here is public, so do not add private names, photos or phone numbers.
 
+`tools/coverage.py` shows how much of spoken English the lessons contain, and which common words are
+still missing (word counts: SUBTLEX-US).
+
 ## Credits
 - Pictures: Microsoft Fluent Emoji (MIT), via `@lobehub/fluent-emoji-3d`
 - English voice: Piper `en_US-kristin-medium` (public domain recordings)

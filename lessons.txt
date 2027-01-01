@@ -288,3 +288,280 @@
 1f4de | Please call my family | Ju lutem, thirrni familjen time | pliiz kol maj fémili
 1f3e1 | I want to go home | Dua të shkoj në shtëpi | aj uant të gou houm
 1f91d | Nice to meet you | Gëzohem që u njohëm | najs të miit ju
+
+= people | 👫 | Unë, ai, ajo, ne
+👨 | He is a good man | Ai është burrë i mirë | hii iz ë gud men
+👩 | She is a strong woman | Ajo është grua e fortë | shii iz ë strong uúmën
+👫 | We are good friends | Ne jemi miq të mirë | ui ar gud frends
+👥 | They are nice people | Ata janë njerëz të mirë | dhej ar najs pípëll
+👦 | His name is John | Ai quhet John | hiz nejm iz xhon
+👧 | Her name is Anna | Ajo quhet Ana | hër nejm iz éna
+🏠 | This is our house | Kjo është shtëpia jonë | dhis iz áuër haus
+🚗 | That is their car | Ajo është makina e tyre | dhet iz dher kar
+👤 | Who is that person? | Kush është ai person? | hu iz dhet përsën
+❤️ | I love them all | I dua të gjithë | aj lav dhem ol
+
+= thinking | 🤔 | Mendimi im
+🤔 | I think so | Mendoj se po | aj think sou
+🙅 | I don't think so | Nuk besoj | aj dount think sou
+👍 | You are right | Keni të drejtë | ju ar rajt
+👎 | That is wrong | Kjo është gabim | dhet iz rong
+🙏 | I hope so | Shpresoj | aj houp sou
+💡 | That's a great idea | Ide shumë e mirë | dhets ë grejt ajdíë
+😮 | Really? Are you sure? | Vërtet? Jeni e sigurt? | ríëli? ar ju shur
+🤷 | I don't know why | Nuk e di pse | aj dount nou uaj
+💬 | What do you mean? | Çfarë doni të thoni? | uat du ju miin
+😌 | It doesn't matter | Nuk ka rëndësi | it dázënt métër
+
+= past | 📖 | Dikur dhe dje
+👶 | I was born in a small town | U linda në një qytet të vogël | aj uoz born in ë smol taun
+😊 | We were very happy | Ishim shumë të lumtur | ui uër véri hépi
+🏫 | I went to school there | Shkova në shkollë atje | aj uent të skuul dher
+🎉 | We had a lot of fun | U kënaqëm shumë | ui hed ë lot ov fan
+✈️ | I came here last year | Erdha këtu vitin e kaluar | aj kejm hiër last jiër
+👀 | I saw him yesterday | E pashë atë dje | aj so him jéstërdej
+👂 | She told me everything | Ajo më tregoi gjithçka | shii tould mii évrithing
+🤷 | I didn't know that | Nuk e dija këtë | aj dídënt nou dhet
+⏳ | It was a long time ago | Ka qenë shumë kohë më parë | it uoz ë long tajm ëgóu
+🍲 | I made this myself | E bëra vetë këtë | aj mejd dhis majsélf
+
+= future | 🔮 | Do të bëj
+🔜 | I will do it soon | Do ta bëj së shpejti | aj uill du it suun
+🏡 | I am going home now | Po shkoj në shtëpi tani | aj em góing houm nau
+📞 | I'll call you back | Do t'ju telefonoj përsëri | ajll kol ju bek
+🌙 | We could go tonight | Mund të shkojmë sonte | ui kud gou tunájt
+🗓️ | Maybe next week | Ndoshta javën tjetër | méjbi nekst uiik
+🤞 | I hope you will come | Shpresoj se do të vini | aj houp ju uill kam
+🚫 | I won't do that again | Nuk do ta bëj më | aj uount du dhet ëgén
+👵 | I want to see my family | Dua të shoh familjen time | aj uant të sii maj fémili
+🧳 | They are coming on Friday | Ata vijnë të premten | dhej ar káming on frájdej
+🎁 | This is for you | Kjo është për ju | dhis iz for ju
+
+= because | 🔗 | Sepse, por, nëse
+😴 | I'm tired because I worked today | Jam e lodhur sepse punova sot | ajm tájërd bikóz aj uërkt tudéj
+☕ | Tea or coffee? | Çaj apo kafe? | tii or kófi
+🌧️ | If it rains, I stay home | Nëse bie shi, rri në shtëpi | if it rejnz, aj stej houm
+💵 | It is nice but expensive | Është e bukur, por e shtrenjtë | it iz najs bat ekspénsiv
+⏰ | Wait until I come back | Prisni derisa të kthehem | uejt antíll aj kam bek
+🍽️ | We eat before we go | Hamë para se të ikim | ui iit bifór ui gou
+🛏️ | After that, I went to bed | Pas kësaj shkova të fle | áftër dhet, aj uent të bed
+👭 | You can come with us | Mund të vini me ne | ju ken kam uith as
+🏃 | I can't go without you | Nuk mund të shkoj pa ju | aj kent gou uitháut ju
+🧂 | I like it with more salt | Më pëlqen me më shumë kripë | aj lajk it uith mor solt
+
+= where | 📍 | Ku është?
+📦 | It is in the box | Është në kuti | it iz in dhë boks
+🛋️ | It is on the sofa | Është mbi divan | it iz on dhë sóufa
+🪑 | Look under the chair | Shikoni nën karrige | luk ándër dhë çer
+⬆️ | It is up there | Është atje lart | it iz ap dher
+⬇️ | Go down and turn left | Zbrisni dhe kthehuni majtas | gou daun end tërn left
+➡️ | It is on the right side | Është në anën e djathtë | it iz on dhë rajt sajd
+🏪 | It is near the shop | Është afër dyqanit | it iz niër dhë shop
+🌳 | The dog is outside | Qeni është jashtë | dhë dog iz autsájd
+🗺️ | Is it far from here? | A është larg nga këtu? | iz it far from hiër
+🏦 | It's between the bank and the school | Është midis bankës dhe shkollës | its bituíin dhë benk end dhë skuul
+
+= time | 🕰️ | Koha dhe ditët
+🌅 | I get up early every day | Zgjohem herët çdo ditë | aj get ap ërli évri dej
+🌆 | I am always home at night | Natën jam gjithmonë në shtëpi | aj em ólwejz houm et najt
+🚭 | I never smoke | Nuk pi kurrë duhan | aj névër smouk
+🔁 | We often talk on the phone | Flasim shpesh në telefon | ui ófën tok on dhë foun
+🕛 | It's already late | Tashmë është vonë | its olrédi lejt
+🕐 | Just a few more minutes | Edhe pak minuta | xhast ë fju mor mínits
+📅 | I was here last month | Isha këtu muajin e kaluar | aj uoz hiër last manth
+🎆 | Happy New Year! | Gëzuar Vitin e Ri! | hépi nju jiër
+☀️ | It was the best day of my life | Ishte dita më e bukur e jetës sime | it uoz dhë best dej ov maj lajf
+🥇 | This is my first time here | Jam këtu për herë të parë | dhis iz maj fërst tajm hiër
+
+= helping | 🆘 | Ju lutem, më ndihmoni
+🔎 | I can't find my bag | Nuk e gjej çantën time | aj kent fajnd maj beg
+👓 | I need my glasses to read | Më duhen syzet për të lexuar | aj niid maj glésis të riid
+🫴 | Can you give me that? | Mund të ma jepni atë? | ken ju giv mii dhet
+✍️ | Could you write it down? | Mund ta shkruani? | kud ju rajt it daun
+🚪 | Please open the door | Ju lutem, hapni derën | pliiz óupën dhë dor
+🪟 | Please close the window | Ju lutem, mbyllni dritaren | pliiz klouz dhë uíndou
+📺 | Turn off the TV | Fikeni televizorin | tërn of dhë tii-vii
+🛑 | Stop here, please | Ndaloni këtu, ju lutem | stop hiër, pliiz
+⌛ | Wait for me! | Më prisni! | uejt for mii
+🫂 | Thanks for your help | Faleminderit për ndihmën | thenks for jor help
+
+= things | 🧺 | Ky, ajo, gjëra
+👉 | What is this thing? | Çfarë është kjo gjë? | uat iz dhis thing
+🍎 | I want the other one | Dua tjetrën | aj uant dhë ádhër uan
+🥧 | Is there any food left? | Ka mbetur ndonjë ushqim? | iz dher éni fuud left
+🫙 | There is nothing in it | Nuk ka asgjë brenda | dher iz náthing in it
+🧦 | These are too big | Këto janë shumë të mëdha | dhiiz ar tuu big
+👟 | Those shoes are old | Ato këpucë janë të vjetra | dhouz shuuz ar ould
+🎨 | Which color do you like? | Cila ngjyrë ju pëlqen? | uiç kálër du ju lajk
+🔍 | I'm looking for something | Po kërkoj diçka | ajm lúking for sámthing
+♻️ | They are both the same | Të dyja janë njësoj | dhej ar bouth dhë sejm
+🛍️ | I don't need anything else | Nuk më duhet asgjë tjetër | aj dount niid énithing els
+
+= feelings | 🥰 | Ndjenjat
+🥰 | I miss you so much | Më merr malli shumë për ju | aj mis ju sou maç
+😢 | Why are you sad? | Pse jeni e mërzitur? | uaj ar ju sed
+😨 | Don't be afraid | Mos kini frikë | dount bii ëfréjd
+😌 | I feel better now | Tani ndihem më mirë | aj fiil bétër nau
+😠 | He was angry with me | Ai ishte i zemëruar me mua | hii uoz éngri uith mii
+🥳 | I'm so happy for you | Gëzohem shumë për ju | ajm sou hépi for ju
+🧘 | Everything will be okay | Gjithçka do të shkojë mirë | évrithing uill bii oukéj
+💪 | You can do it! | Mund t'ia dilni! | ju ken du it
+😍 | You look beautiful | Dukeni e bukur | ju luk bjútifull
+🤭 | That was so funny | Ishte shumë për të qeshur | dhet uoz sou fáni
+
+= stories | 🗨️ | Tregoj një histori
+👂 | Have you ever heard this story? | E keni dëgjuar ndonjëherë këtë histori? | hev ju évër hërd dhis stóri
+📺 | I watched it on TV | E pashë në televizor | aj uoçt it on tii-vii
+📰 | Did you see the news? | I patë lajmet? | did ju sii dhë njuz
+👨 | He said he would come | Ai tha se do të vinte | hii sed hii uud kam
+👩 | She asked about you | Ajo pyeti për ju | shii askt ëbáut ju
+💭 | I thought you knew | Mendova se e dinit | aj thot ju nju
+😲 | Something bad happened | Ndodhi diçka e keqe | sámthing bed hépënd
+🚗 | Someone took my car | Dikush ma mori makinën | sámuan tuk maj kar
+🏁 | That's how it ended | Kështu përfundoi | dhets hau it éndid
+🤫 | Don't tell anyone | Mos i tregoni askujt | dount tell éniuan
+
+= talking | 🗣️ | Fjalë të vogla në bisedë
+👌 | Yeah, of course | Po, sigurisht | jeë, ov kors
+👋 | Oh, hello again! | Oh, përshëndetje përsëri! | ou, helóu ëgén
+👀 | Look at that! | Shikoni atë! | luk et dhet
+🚶 | Let's go! | Shkojmë! | lets gou
+🧏 | Listen to me, please | Më dëgjoni, ju lutem | lísën të mii, pliiz
+🤝 | Well, it depends | Epo, varet | uell, it dipénds
+🙂 | I'm just saying | Thjesht po them | ajm xhast séjing
+🆗 | That's enough, thanks | Mjafton, faleminderit | dhets ináf, thenks
+🚪 | I have to go now | Duhet të iki tani | aj hev të gou nau
+🛌 | Good night, sleep well | Natën e mirë, gjumë të ëmbël | gud najt, sliip uell
+
+= ability | 💪 | Mund, duhet, lejohet
+🏊 | I can swim a little | Di të notoj pak | aj ken suim ë lítëll
+🚗 | I can't drive | Nuk di të ngas makinën | aj kent drajv
+🍬 | You should eat less sugar | Duhet të hani më pak sheqer | ju shud iit les shúgër
+🏥 | You must see a doctor | Duhet të shkoni te mjeku | ju mast sii ë dóktër
+🪑 | May I sit here? | A mund të ulem këtu? | mej aj sit hiër
+📖 | I want to learn English | Dua të mësoj anglisht | aj uant të lërn ínglish
+🎧 | I'm trying to understand | Po përpiqem të kuptoj | ajm trájing të andërsténd
+🚫 | You don't have to pay | Nuk keni pse të paguani | ju dount hev të pej
+🔐 | I couldn't open it | Nuk munda ta hapja | aj kúdënt óupën it
+🗝️ | We need to keep it safe | Duhet ta ruajmë mirë | ui niid të kiip it sejf
+
+= comparing | 📏 | Më i madh, më i mirë
+🐘 | It is very big | Është shumë i madh | it iz véri big
+🐭 | It is too small | Është shumë i vogël | it iz tuu smol
+🥇 | This one is better | Kjo është më e mirë | dhis uan iz bétër
+🏆 | It's the best in the world | Është më i miri në botë | its dhë best in dhë uërld
+🧊 | It was colder than today | Ishte më ftohtë se sot | it uoz kóuldër dhen tudéj
+📈 | We need more people | Na duhen më shumë njerëz | ui niid mor pípëll
+🧩 | It's not as hard as it looks | Nuk është aq e vështirë sa duket | its not ez hard ez it luks
+🍰 | Only half, please | Vetëm gjysmën, ju lutem | óunli haf, pliiz
+🌈 | They are very different | Janë shumë të ndryshme | dhej ar véri dífrënt
+🔝 | The top of the house is high | Maja e shtëpisë është e lartë | dhë top ov dhë haus iz haj
+
+= living | 🏡 | Jeta në shtëpi
+🛁 | The water is running | Uji po rrjedh | dhë uótër iz ráning
+🧹 | I do the house work myself | Punët e shtëpisë i bëj vetë | aj du dhë haus uërk majsélf
+🍲 | I'm making dinner | Po gatuaj darkën | ajm méjking dínër
+🍽️ | Dinner is ready, come and eat | Darka është gati, ejani të hani | dínër iz rédi, kam end iit
+📺 | The kids are watching TV | Fëmijët po shohin televizor | dhë kids ar uóçing tii-vii
+🎲 | The children play together | Fëmijët luajnë së bashku | dhë çíldrën plej tugédhër
+💡 | Leave the light on | Lëreni dritën ndezur | liiv dhë lajt on
+🗑️ | Take this out, please | Nxirreni këtë jashtë, ju lutem | tejk dhis aut, pliiz
+🎵 | I love this music | Më pëlqen shumë kjo muzikë | aj lav dhis mjúzik
+🔥 | It's getting hot in here | Po bëhet vapë këtu brenda | its géting hot in hiër
+
+= citylife | 🏙️ | Qyteti dhe shërbimet
+🚌 | Does this bus go to the city? | A shkon ky autobus në qytet? | daz dhis bas gou të dhë síti
+🚏 | Where is the next stop? | Ku është ndalesa tjetër? | uer iz dhë nekst stop
+🛣️ | It's on the main street | Është në rrugën kryesore | its on dhë mejn striit
+🏛️ | The public office is closed | Zyra publike është e mbyllur | dhë páblik ófis iz klouzd
+🏧 | I need some money from the bank | Më duhen ca para nga banka | aj niid sam máni from dhë benk
+🏥 | The health center is open | Qendra shëndetësore është e hapur | dhë helth séntër iz óupën
+📍 | This is the right place | Ky është vendi i duhur | dhis iz dhë rajt plejs
+🎫 | I have a problem with my card | Kam një problem me kartën | aj hev ë próblëm uith maj kard
+👮 | Call the police, it's an emergency | Thirrni policinë, është urgjencë | kol dhë pëlíis, its ën imërxhënsi
+🧾 | I need more information | Më duhen më shumë të dhëna | aj niid mor infërméjshën
+
+= country | 🌍 | Vendi dhe bota
+🏔️ | My country is beautiful | Vendi im është i bukur | maj kántri iz bjútifull
+🏠 | My house is in the south | Shtëpia ime është në jug | maj haus iz in dhë sauth
+🧭 | They live in the north | Ata jetojnë në veri | dhej liv in dhë north
+🇺🇸 | He lives in the United States | Ai jeton në Shtetet e Bashkuara | hii livz in dhë junájtid stejts
+🏛️ | The government changed the law | Qeveria ndryshoi ligjin | dhë gávërnmënt çejnxhd dhë lo
+🕊️ | The war is over | Lufta mbaroi | dhë uor iz óuvër
+⛪ | I believe in God | Besoj në Zot | aj bilíiv in god
+🗳️ | The new president said that | Këtë e tha presidenti i ri | dhë nju prézidënt sed dhet
+🌎 | The whole world is talking | Po flet e gjithë bota | dhë houll uërld iz tóking
+👨‍👩‍👧 | Many families left the country | Shumë familje u larguan nga vendi | méni fémiliz left dhë kántri
+
+= learning | 📚 | Mësoj dhe pyes
+🅰️ | What does this word mean? | Çfarë do të thotë kjo fjalë? | uat daz dhis uërd miin
+🗣️ | How do you say it in English? | Si thuhet në anglisht? | hau du ju sej it in ínglish
+📖 | I'm reading a good book | Po lexoj një libër të mirë | ajm ríiding ë gud buk
+🏫 | My son is at university | Djali im është në universitet | maj san iz et junivërsiti
+👩‍🏫 | The class starts at nine | Mësimi fillon në orën nëntë | dhë klas starts et najn
+❓ | Any other questions? | Ka pyetje të tjera? | éni ádhër kuésçëns
+🧠 | I can't remember the name | Nuk më kujtohet emri | aj kent rimémbër dhë nejm
+✅ | Yes, I got it | Po, e kuptova | jes, aj got it
+🔤 | Show me an example | Më tregoni një shembull | shou mii ën egzámpëll
+💯 | You did a great job | Bëtë punë të shkëlqyer | ju did ë grejt xhob
+
+= plans | 📝 | Ftesa dhe plane
+☕ | Do you want to come over? | Doni të vini nga ne? | du ju uant të kam óuvër
+🎂 | It's my birthday this week | Këtë javë kam ditëlindjen | its maj bërthdej dhis uiik
+🍷 | We're having a party | Po bëjmë një festë | uir héving ë párti
+🚶 | Do you want to go for a walk? | Doni të dalim për një shëtitje? | du ju uant të gou for ë uok
+🎬 | What time does the show start? | Në ç'orë fillon shfaqja? | uat tajm daz dhë shou start
+👥 | Is anyone else coming? | Vjen edhe dikush tjetër? | iz éniuan els káming
+🤷 | It's up to you | Si të doni ju | its ap të ju
+🕖 | I'll be there at seven | Do të jem atje në orën shtatë | ajll bii dher et séven
+🏠 | Make yourself at home | Ndihuni si në shtëpinë tuaj | mejk jorsélf et houm
+🚗 | Can you drive me home? | Mund të më çoni në shtëpi? | ken ju drajv mii houm
+
+= business | 🏢 | Puna, paratë, letrat
+🏢 | He works for a big company | Ai punon për një kompani të madhe | hii uërks for ë big kámpëni
+💼 | She has her own business | Ajo ka biznesin e saj | shii hez hër oun bíznis
+📧 | I sent you the report | Ju dërgova raportin | aj sent ju dhë ripórt
+🧑‍💻 | It's on the computer system | Është në sistemin e kompjuterit | its on dhë këmpjútër sístëm
+📊 | The price is going up | Çmimi po rritet | dhë prajs iz góing ap
+📝 | Read this before you sign | Lexojeni para se të firmosni | riid dhis bifór ju sajn
+⏱️ | I work full time | Punoj me orar të plotë | aj uërk full tajm
+👥 | Our team did well | Ekipi ynë ia doli mirë | áuër tiim did uell
+🔢 | What is your number? | Cili është numri juaj? | uat iz jor námbër
+💰 | They want three million | Duan tre milionë | dhej uant thrii míliën
+
+
+= relatives | 👪 | Familja dhe të afërmit
+👩 | My mom was a great cook | Mamaja ime gatuante shumë mirë | maj mom uoz ë grejt kuk
+👨 | His dad is at work | Babai i tij është në punë | hiz ded iz et uërk
+🤵 | My husband is waiting for me | Burri im po më pret | maj házbënd iz uéjting for mii
+👰 | His wife is very kind | Gruaja e tij është shumë e sjellshme | hiz uajf iz véri kajnd
+👦 | My brother lives there | Vëllai im jeton atje | maj brádhër livz dher
+👧 | Her sister called me | Motra e saj më telefonoi | hër sístër kold mii
+👶 | My daughter had a baby | Vajza ime lindi një fëmijë | maj dótër hed ë béjbi
+👴 | My father died years ago | Babai im vdiq vite më parë | maj fádhër dajd jiërs ëgóu
+💑 | They got married last month | U martuan muajin e kaluar | dhej got mérid last manth
+💞 | We have been together for fifty years | Kemi pesëdhjetë vjet bashkë | ui hev biin tugédhër for fífti jiërs
+
+= polite | 🎩 | Me mirësjellje
+🙋 | Excuse me, sir | Më falni, zotëri | ekskjúz mii, sër
+🚪 | Welcome, come in! | Mirë se vini, hyni! | uélkëm, kam in
+🥤 | Something to drink? | Diçka për të pirë? | sámthing të drink
+☕ | Another coffee? | Edhe një kafe? | ënádhër kófi
+🙂 | You're welcome | S'ka përse | jor uélkëm
+🫶 | That's very kind of you | Jeni shumë i sjellshëm | dhets véri kajnd ov ju
+🏃 | Sorry, I'm in a hurry | Më falni, nxitoj | sóri, ajm in ë hári
+🤐 | Never mind | S'ka gjë | névër majnd
+🌷 | Say hi to your family | Të fala familjes | sej haj të jor fémili
+🚗 | Take care on the road | Kujdes rrugës | tejk ker on dhë roud
+
+= reactions | 😲 | Kur ndodh diçka
+👋 | Hey, guys! | Ej, njerëz! | hej, gajz
+😲 | Oh my God, what happened? | O Zot, çfarë ndodhi? | ou maj god, uat hépënd
+🤕 | Are you hurt? | A u vratë? | ar ju hërt
+🩸 | I cut my hand | Preva dorën | aj kat maj hend
+🔥 | There is a fire! | Ka zjarr! | dher iz ë fájër
+🗝️ | I lost my key, then I found it | Humba çelësin, pastaj e gjeta | aj lost maj kii, dhen aj faund it
+😵 | That's crazy! | Kjo është çmenduri! | dhets kréjzi
+🤞 | Good luck! | Fat të mbarë! | gud lak
+🤔 | I guess it might be true | Mbase është e vërtetë | aj ges it majt bii truu
+😌 | Don't worry, it's all done | Mos u shqetësoni, u krye | dount uári, its ol dan
